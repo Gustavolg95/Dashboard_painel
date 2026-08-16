@@ -20,6 +20,7 @@ Dashboard de BI interativo para um varejo fictício de eletrônicos, construído
 Base sintética gerada para fins acadêmicos, simulando pedidos de um varejo de eletrônicos no Brasil entre setembro/2025 e agosto/2026.
 
 **Colunas categóricas:** `id_pedido`, `data_pedido`, `uf`, `regiao`, `canal_venda`, `categoria_produto`, `forma_pagamento`, `segmento_cliente`
+
 **Colunas numéricas:** `quantidade`, `preco_unitario`, `desconto_pct`, `receita_liquida`, `custo_total`, `tempo_entrega_dias`, `avaliacao_cliente`
 
 Regras de negócio embutidas na geração (não é ruído aleatório uniforme):
