@@ -2,9 +2,7 @@
 
 Dashboard de BI interativo para um varejo fictício de eletrônicos, construído a partir de dados sintéticos — atividade acadêmica de visualização de dados.
 
-**[▶ Abrir o dashboard (GitHub Pages)](https://SEU-USUARIO.github.io/SEU-REPOSITORIO/dashboard_techvarejo.html)**
-
-> Troque `SEU-USUARIO` e `SEU-REPOSITORIO` pelo seu usuário e pelo nome do repositório assim que publicar (veja "Como publicar" abaixo).
+**[Clique para abrir o dashboard (GitHub Pages)](https://gustavolg95.github.io/Dashboard_painel/)**
 
 [![Preview do dashboard](dashboard_techvarejo.png)](dashboard_techvarejo.html)
 
@@ -46,15 +44,15 @@ Regras de negócio embutidas na geração (não é ruído aleatório uniforme):
 
 ## Como usar
 
-**Localmente:** clone o repositório e abra `dashboard_techvarejo.html` direto no navegador — não precisa de servidor, build ou instalação.
+**Localmente:** clone o repositório e abra `index.html` direto no navegador — não precisa de servidor, build ou instalação.
 
 ```bash
-git clone https://github.com/SEU-USUARIO/SEU-REPOSITORIO.git
+git clone URL-SEU-REPOSITORIO
 cd SEU-REPOSITORIO
-# dê duplo clique em dashboard_techvarejo.html, ou:
-open dashboard_techvarejo.html      # macOS
-xdg-open dashboard_techvarejo.html  # Linux
-start dashboard_techvarejo.html     # Windows (cmd)
+# dê duplo clique em index.html, ou:
+open index.html      # macOS
+xdg-open index.html  # Linux
+start index.html     # Windows (cmd)
 ```
 
 **Publicado (GitHub Pages):** acesse o link no topo deste README depois de seguir os passos de publicação abaixo.
